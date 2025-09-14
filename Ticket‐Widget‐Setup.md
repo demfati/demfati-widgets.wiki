@@ -7,14 +7,8 @@ The **Ticket Widget** allows you to sell event tickets directly from your websit
 ## 🔧 Installation
 
 ```html
-<div id="demfati-ticket"></div>
-<script src="https://cdn.demfati.com/widgets/ticket.js"></script>
+<div id="demfati-ticket" data-type="tickets" data-request="TEDX_UNILAG"></div>
+<script src="https://cdn.demfati.com/widgets/demfati-widget.js"></script>
 <script>
-  dmfwl.init({
-    eventId: "EVENT123",
-    theme: "dark",
-    onPurchase: function(order) {
-      console.log("Ticket purchased:", order);
-    }
-  });
+  dmfwl.init();
 </script>
